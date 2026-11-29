@@ -150,6 +150,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .feature__text p { color: var(--text-2); max-width: 44ch; }
 .feature__text .feature__stack { font-size: 0.95rem; }
 .feature__links { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; margin-top: 0.5rem; }
+.feature + .feature { margin-top: clamp(3.5rem, 8vw, 6rem); }
 
 /* project index */
 .work { margin-top: clamp(4rem, 9vh, 6rem); border-top: 1px solid var(--rule); }
@@ -171,6 +172,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .work__row:hover .work__name a, .work__name a:focus-visible { background-size: 100% 1px; }
 .work__kind { grid-area: kind; color: var(--glow); font-size: 0.95rem; font-weight: 500; }
 .work__desc { grid-area: desc; color: var(--text-2); max-width: 60ch; }
+.work__row--actions .work__name a::after { content: none; }
+.work__row--actions .work__desc .link { display: inline-block; margin-top: 0.55rem; font-size: 0.92rem; }
 
 /* about */
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 7vw, 7rem); align-items: start; }

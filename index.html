@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>MCD — Full-stack geliştirici · Web, Discord botları, açık kaynak</title>
-  <meta name="description" content="MCD'nin portföyü: Yaprak Doktoru, Ribbath web framework'ü, Aurora UI liquid glass kiti ve Oirat Discord botları. Hızlı, sade web deneyimleri yapan full-stack geliştirici.">
+  <meta name="description" content="MCD'nin portföyü. Blok Atlası, Ligium, JSON Mercek, Akış Panosu ve diğer web projeleri.">
   <meta name="author" content="MCD">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://mcd4hell.github.io/mcd/">
@@ -65,7 +65,11 @@
           { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareSourceCode", "name": "Ribbath", "description": "Derlenen, sanal DOM'suz web dili ve framework'ü; yanında OLED koyu utility CSS darkrib.", "codeRepository": "https://github.com/mcd4hell/ribbath", "programmingLanguage": "JavaScript", "author": { "@id": "https://mcd4hell.github.io/mcd/#mcd" } } },
           { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "Aurora UI", "description": "Sıfır build, tek CSS dosyası, 40'tan fazla bileşenli liquid glass arayüz kiti.", "codeRepository": "https://github.com/mcd4hell/aurora-ui", "programmingLanguage": "CSS", "author": { "@id": "https://mcd4hell.github.io/mcd/#mcd" } } },
           { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "Oirat Moderation", "description": "Oirat Discord sunucusu için uyarı, susturma, otomatik kural ve log botu.", "applicationCategory": "CommunicationApplication", "operatingSystem": "Discord", "author": { "@id": "https://mcd4hell.github.io/mcd/#mcd" } } },
-          { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareApplication", "name": "Oirat Guard", "description": "Raid, spam ve sahte hesaplara karşı Discord güvenlik botu.", "applicationCategory": "SecurityApplication", "operatingSystem": "Discord", "author": { "@id": "https://mcd4hell.github.io/mcd/#mcd" } } }
+          { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareApplication", "name": "Oirat Guard", "description": "Raid, spam ve sahte hesaplara karşı Discord güvenlik botu.", "applicationCategory": "SecurityApplication", "operatingSystem": "Discord", "author": { "@id": "https://mcd4hell.github.io/mcd/#mcd" } } },
+          { "@type": "ListItem", "position": 6, "item": { "@type": "WebApplication", "name": "Blok Atlası", "description": "Minecraft dünyaları için koordinatlı harita ve salt okunur paylaşım.", "url": "https://blok-atlasi.vercel.app/", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 7, "item": { "@type": "WebApplication", "name": "JSON Mercek", "description": "JSON belgeleri için tarayıcıda çalışan karşılaştırma aracı.", "url": "https://mcd4hell.github.io/json-mercek/", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 8, "item": { "@type": "WebApplication", "name": "Akış Panosu", "description": "Prova ve sunumlar için bölümlü zamanlayıcı.", "url": "https://mcd4hell.github.io/akis-panosu/", "operatingSystem": "Web" } },
+          { "@type": "ListItem", "position": 9, "item": { "@type": "WebApplication", "name": "Ligium", "description": "Amatör futbol fikstürü, skorlar ve turnuva araçları.", "url": "https://ligium.vercel.app/", "operatingSystem": "Web" } }
         ]
       }
     ]
@@ -108,6 +112,21 @@
       <h2 id="projeler-baslik" class="section__title">Projeler</h2>
 
       <article class="feature">
+        <a class="feature__shot" href="https://blok-atlasi.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="img/blok-atlasi.webp" srcset="img/blok-atlasi-720.webp 720w, img/blok-atlasi.webp 1440w" sizes="(max-width: 880px) 100vw, 60vw" width="1440" height="900" loading="lazy" decoding="async" alt="">
+        </a>
+        <div class="feature__text">
+          <h3 class="feature__name">Blok Atlası</h3>
+          <p>Minecraft dünyanı haritaya dök, X ve Z koordinatlarıyla konumları işaretle. Not ve ekran görüntüsü eklediğin atlası arkadaşlarına salt okunur bağlantıyla gönder.</p>
+          <p class="feature__stack">Tailwind CSS, Montserrat ve Vercel Blob.</p>
+          <div class="feature__links">
+            <a class="btn btn--light" href="https://blok-atlasi.vercel.app/" target="_blank" rel="noopener">Atlası aç</a>
+            <a class="link" href="https://github.com/mcd4hell/blok-atlasi" target="_blank" rel="noopener">Kaynak kodu</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="feature">
         <a class="feature__shot" href="https://bitki-doktoru-liard.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
           <img src="img/yaprak-doktoru.webp" srcset="img/yaprak-doktoru-720.webp 720w, img/yaprak-doktoru.webp 1440w" sizes="(max-width: 880px) 100vw, 60vw" width="1440" height="900" loading="lazy" decoding="async" alt="">
         </a>
@@ -123,6 +142,21 @@
       </article>
 
       <ul class="work" role="list">
+        <li class="work__row work__row--actions" style="--glow: var(--lilac)">
+          <h3 class="work__name"><a href="https://mcd4hell.github.io/json-mercek/" target="_blank" rel="noopener">JSON Mercek</a></h3>
+          <p class="work__kind">Geliştirici aracı</p>
+          <div class="work__desc"><p>İki JSON belgesini tarayıcıda karşılaştır. Eklenen, silinen ve değişen alanları yollarıyla gör, raporu indir.</p><a class="link" href="https://github.com/mcd4hell/json-mercek" target="_blank" rel="noopener">Kaynak kodu</a></div>
+        </li>
+        <li class="work__row work__row--actions" style="--glow: var(--peach)">
+          <h3 class="work__name"><a href="https://mcd4hell.github.io/akis-panosu/" target="_blank" rel="noopener">Akış Panosu</a></h3>
+          <p class="work__kind">Prova zamanlayıcısı</p>
+          <div class="work__desc"><p>Sunum veya yayınını süreli bölümlere ayır. Sayaç bir bölüm bittiğinde sıradakine geçer.</p><a class="link" href="https://github.com/mcd4hell/akis-panosu" target="_blank" rel="noopener">Kaynak kodu</a></div>
+        </li>
+        <li class="work__row work__row--actions" style="--glow: var(--mint)">
+          <h3 class="work__name"><a href="https://ligium.vercel.app/" target="_blank" rel="noopener">Ligium</a></h3>
+          <p class="work__kind">Amatör futbol yönetimi</p>
+          <div class="work__desc"><p>Fikstür, puan durumu ve eleme ağacı. Örnek bir maçın skorunu değiştirip sıralamayı anında izle.</p><a class="link" href="https://github.com/mcd4hell/ligium" target="_blank" rel="noopener">Kaynak kodu</a></div>
+        </li>
         <li class="work__row" style="--glow: var(--lilac)">
           <h3 class="work__name"><a href="https://github.com/mcd4hell/ribbath" target="_blank" rel="noopener">Ribbath</a></h3>
           <p class="work__kind">Web dili ve framework'ü</p>
